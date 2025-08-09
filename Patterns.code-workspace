@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Java"
+		},
+		{
+			"path": "../Java Questions"
+		},
+		{
+			"path": "../Java_LeetCode_problems"
+		},
+		{
+			"path": "../JavaProjects"
+		}
+	],
+	"settings": {}
+}
